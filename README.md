@@ -44,3 +44,24 @@ Door de implementatie van de FSC-componenten systematisch aan deze tests te onde
 
 
 Er is [een compliance tester]((https://gitlab.com/commonground/fsc/compliance-tester) gemaakt die een gedeelte van de  test suite een automatisch uitvoert. De compliance tester kan als hulpmiddel worden gebruikt om te verifiëren of een implementatie FSC correct heeft geïmplementeerd.  
+
+## FSC
+
+### Repositories
+- https://github.com/Logius-standaarden/fsc-core
+- https://github.com/Logius-standaarden/fsc-logging
+- https://github.com/Logius-standaarden/fsc-properties
+- https://github.com/Logius-standaarden/fsc-regulated-area
+- https://github.com/Logius-standaarden/fsc-test-suite
+
+### Publicaties
+- https://gitdocumentatie.logius.nl/publicatie/fsc/core/
+- https://gitdocumentatie.logius.nl/publicatie/fsc/logging/
+- https://gitdocumentatie.logius.nl/publicatie/fsc/properties/
+- https://gitdocumentatie.logius.nl/publicatie/fsc/regulated-area/
+
+### Werkversies
+- https://logius-standaarden.github.io/fsc-core/
+- https://logius-standaarden.github.io/fsc-logging/
+- https://logius-standaarden.github.io/fsc-properties/
+- https://logius-standaarden.github.io/fsc-regulated-area/
